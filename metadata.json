@@ -1,0 +1,7 @@
+{
+  "name": "Aetheris: Atmospheric Research & Pollution Monitoring Platform",
+  "description": "A real-time operations dashboard for atmospheric research, featuring 3D global pollution mapping, vertical LIDAR profiling, and AI-driven environmental analytics.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
